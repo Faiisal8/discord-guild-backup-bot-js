@@ -1,0 +1,15 @@
+{
+  "name": "backup_discord_bot_js",
+  "version": "0.1.0",
+  "description": "A Discord bot that backs up and restores a guild's roles, categories, and channels using a JSON file.",
+  "author": "https://github.com/Faiisal8",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0"
+  }
+}
